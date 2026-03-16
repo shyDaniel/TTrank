@@ -1,0 +1,758 @@
+[
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 141,
+    "points": 227,
+    "date": "2003-01",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 149,
+    "points": 431,
+    "date": "2003-02",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 108,
+    "points": 245,
+    "date": "2003-03",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 123,
+    "points": 151,
+    "date": "2003-04",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 102,
+    "points": 26,
+    "date": "2003-05",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 184,
+    "points": 324,
+    "date": "2003-06",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 176,
+    "points": 133,
+    "date": "2003-07",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 104,
+    "points": 61,
+    "date": "2003-08",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 154,
+    "points": 238,
+    "date": "2003-09",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 154,
+    "points": 135,
+    "date": "2003-10",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 172,
+    "points": 215,
+    "date": "2003-11",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 135,
+    "points": 286,
+    "date": "2003-12",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 4,
+    "points": 11844,
+    "date": "2003-01",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 3,
+    "points": 8613,
+    "date": "2003-02",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 4,
+    "points": 9973,
+    "date": "2003-03",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 3,
+    "points": 8412,
+    "date": "2003-04",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 4,
+    "points": 12509,
+    "date": "2003-05",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 5,
+    "points": 9925,
+    "date": "2003-06",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 2,
+    "points": 11638,
+    "date": "2003-07",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 6,
+    "points": 4360,
+    "date": "2003-08",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 5,
+    "points": 10589,
+    "date": "2003-09",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 2,
+    "points": 8145,
+    "date": "2003-10",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 2,
+    "points": 11377,
+    "date": "2003-11",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 3,
+    "points": 12498,
+    "date": "2003-12",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 2,
+    "points": 8511,
+    "date": "2003-01",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 5,
+    "points": 8435,
+    "date": "2003-02",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 3,
+    "points": 10942,
+    "date": "2003-03",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 1,
+    "points": 8255,
+    "date": "2003-04",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 3,
+    "points": 12834,
+    "date": "2003-05",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 4,
+    "points": 11135,
+    "date": "2003-06",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 5,
+    "points": 11565,
+    "date": "2003-07",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 4,
+    "points": 9420,
+    "date": "2003-08",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 3,
+    "points": 9541,
+    "date": "2003-09",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 6,
+    "points": 7454,
+    "date": "2003-10",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 4,
+    "points": 9263,
+    "date": "2003-11",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 2,
+    "points": 9100,
+    "date": "2003-12",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 120,
+    "points": 77,
+    "date": "2003-01",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 194,
+    "points": 97,
+    "date": "2003-02",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 181,
+    "points": 126,
+    "date": "2003-03",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 141,
+    "points": 157,
+    "date": "2003-04",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 176,
+    "points": 85,
+    "date": "2003-05",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 125,
+    "points": 243,
+    "date": "2003-06",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 103,
+    "points": 483,
+    "date": "2003-07",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 102,
+    "points": 156,
+    "date": "2003-08",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 102,
+    "points": 439,
+    "date": "2003-09",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 169,
+    "points": 92,
+    "date": "2003-10",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 108,
+    "points": 31,
+    "date": "2003-11",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 122,
+    "points": 74,
+    "date": "2003-12",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 1,
+    "points": 11533,
+    "date": "2003-01",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 3,
+    "points": 9765,
+    "date": "2003-02",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 1,
+    "points": 11426,
+    "date": "2003-03",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 2,
+    "points": 9195,
+    "date": "2003-04",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 1,
+    "points": 10144,
+    "date": "2003-05",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 3,
+    "points": 11694,
+    "date": "2003-06",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 1,
+    "points": 12775,
+    "date": "2003-07",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 4,
+    "points": 8702,
+    "date": "2003-08",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 2,
+    "points": 9091,
+    "date": "2003-09",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 3,
+    "points": 9738,
+    "date": "2003-10",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 4,
+    "points": 11467,
+    "date": "2003-11",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 5,
+    "points": 10099,
+    "date": "2003-12",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 5,
+    "points": 10441,
+    "date": "2003-01",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 3,
+    "points": 10621,
+    "date": "2003-02",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 4,
+    "points": 10655,
+    "date": "2003-03",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 5,
+    "points": 8990,
+    "date": "2003-04",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 1,
+    "points": 9962,
+    "date": "2003-05",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 10,
+    "points": 6400,
+    "date": "2003-06",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 4,
+    "points": 12166,
+    "date": "2003-07",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 10,
+    "points": 5577,
+    "date": "2003-08",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 2,
+    "points": 8496,
+    "date": "2003-09",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 5,
+    "points": 12531,
+    "date": "2003-10",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 3,
+    "points": 11966,
+    "date": "2003-11",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 3,
+    "points": 9914,
+    "date": "2003-12",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 118,
+    "points": 198,
+    "date": "2003-01",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 58,
+    "points": 69,
+    "date": "2003-02",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 65,
+    "points": 260,
+    "date": "2003-03",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 120,
+    "points": 125,
+    "date": "2003-04",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 63,
+    "points": 303,
+    "date": "2003-05",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 113,
+    "points": 150,
+    "date": "2003-06",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 120,
+    "points": 416,
+    "date": "2003-07",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 112,
+    "points": 206,
+    "date": "2003-08",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 104,
+    "points": 162,
+    "date": "2003-09",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 111,
+    "points": 60,
+    "date": "2003-10",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 87,
+    "points": 375,
+    "date": "2003-11",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 144,
+    "points": 104,
+    "date": "2003-12",
+    "week": null
+  }
+]

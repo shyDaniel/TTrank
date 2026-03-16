@@ -1,0 +1,4538 @@
+[
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 1,
+    "points": 9252,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 2,
+    "points": 11458,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 1,
+    "points": 11152,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 4,
+    "points": 11834,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 3,
+    "points": 12532,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 1,
+    "points": 12398,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 2,
+    "points": 8913,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 3,
+    "points": 9295,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 1,
+    "points": 10157,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 2,
+    "points": 12158,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 1,
+    "points": 12158,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "121558",
+    "player_name": "WANG Chuqin",
+    "country": "CHN",
+    "rank": 2,
+    "points": 9252,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 39,
+    "points": 1113,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 42,
+    "points": 775,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 25,
+    "points": 719,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 41,
+    "points": 818,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 27,
+    "points": 1738,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 26,
+    "points": 916,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 38,
+    "points": 1535,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 33,
+    "points": 604,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 24,
+    "points": 1066,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 19,
+    "points": 2683,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 39,
+    "points": 1804,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "122044",
+    "player_name": "MOREGARD Truls",
+    "country": "SWE",
+    "rank": 26,
+    "points": 1404,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 118,
+    "points": 325,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 104,
+    "points": 217,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 100,
+    "points": 165,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 79,
+    "points": 230,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 124,
+    "points": 320,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 111,
+    "points": 248,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 94,
+    "points": 355,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 76,
+    "points": 252,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 122,
+    "points": 347,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 62,
+    "points": 273,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 114,
+    "points": 181,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "137237",
+    "player_name": "LIN Shidong",
+    "country": "CHN",
+    "rank": 62,
+    "points": 354,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 8,
+    "points": 6360,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 7,
+    "points": 5927,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 17,
+    "points": 3876,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 11,
+    "points": 3198,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 15,
+    "points": 3984,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 10,
+    "points": 5425,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 14,
+    "points": 2657,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 16,
+    "points": 3756,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 10,
+    "points": 5686,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 15,
+    "points": 3356,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 16,
+    "points": 2075,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "115641",
+    "player_name": "CALDERANO Hugo",
+    "country": "BRA",
+    "rank": 13,
+    "points": 2644,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 5,
+    "points": 10652,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 1,
+    "points": 10173,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 1,
+    "points": 11448,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 4,
+    "points": 8520,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 6,
+    "points": 7186,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 6,
+    "points": 6431,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 3,
+    "points": 12127,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 5,
+    "points": 8355,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 6,
+    "points": 5876,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 1,
+    "points": 11923,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 6,
+    "points": 6810,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "123980",
+    "player_name": "HARIMOTO Tomokazu",
+    "country": "JPN",
+    "rank": 3,
+    "points": 11633,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 48,
+    "points": 1080,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 62,
+    "points": 259,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 54,
+    "points": 33,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 42,
+    "points": 1727,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 32,
+    "points": 918,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 43,
+    "points": 781,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 64,
+    "points": 158,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 43,
+    "points": 515,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 54,
+    "points": 99,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 38,
+    "points": 1590,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 61,
+    "points": 266,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "135977",
+    "player_name": "LEBRUN Felix",
+    "country": "FRA",
+    "rank": 55,
+    "points": 46,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 9,
+    "points": 7623,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 8,
+    "points": 5699,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 6,
+    "points": 6056,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 9,
+    "points": 5581,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 6,
+    "points": 4919,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 5,
+    "points": 8811,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 9,
+    "points": 4563,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 5,
+    "points": 11870,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 8,
+    "points": 5837,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 3,
+    "points": 8155,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 8,
+    "points": 7420,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "121582",
+    "player_name": "LIN Yun-Ju",
+    "country": "TPE",
+    "rank": 9,
+    "points": 7851,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 57,
+    "points": 497,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 36,
+    "points": 1744,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 66,
+    "points": 27,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 40,
+    "points": 983,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 69,
+    "points": 195,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 55,
+    "points": 26,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 61,
+    "points": 357,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 55,
+    "points": 200,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 53,
+    "points": 303,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 44,
+    "points": 1251,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 53,
+    "points": 342,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "135996",
+    "player_name": "MATSUSHIMA Sora",
+    "country": "JPN",
+    "rank": 47,
+    "points": 732,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 137,
+    "points": 182,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 131,
+    "points": 31,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 126,
+    "points": 51,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 63,
+    "points": 145,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 112,
+    "points": 402,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 108,
+    "points": 326,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 110,
+    "points": 264,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 135,
+    "points": 158,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 113,
+    "points": 257,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 80,
+    "points": 162,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 95,
+    "points": 362,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "135888",
+    "player_name": "XIANG Peng",
+    "country": "CHN",
+    "rank": 62,
+    "points": 235,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 12,
+    "points": 3418,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 9,
+    "points": 6735,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 10,
+    "points": 5256,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 11,
+    "points": 3405,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 16,
+    "points": 3413,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 9,
+    "points": 5505,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 16,
+    "points": 2448,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 11,
+    "points": 2313,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 17,
+    "points": 2765,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 16,
+    "points": 3869,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 17,
+    "points": 3642,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "114936",
+    "player_name": "JANG Woojin",
+    "country": "KOR",
+    "rank": 17,
+    "points": 3560,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 60,
+    "points": 62,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 92,
+    "points": 162,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 49,
+    "points": 1038,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 66,
+    "points": 234,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 52,
+    "points": 117,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 95,
+    "points": 362,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 70,
+    "points": 333,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 72,
+    "points": 325,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 53,
+    "points": 426,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 57,
+    "points": 301,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 70,
+    "points": 153,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "MA_LONG",
+    "player_name": "MA Long",
+    "country": "CHN",
+    "rank": 86,
+    "points": 96,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 13,
+    "points": 2832,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 9,
+    "points": 5467,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 10,
+    "points": 5262,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 13,
+    "points": 3745,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 5,
+    "points": 9291,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 12,
+    "points": 2082,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 9,
+    "points": 4607,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 6,
+    "points": 7966,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 12,
+    "points": 3051,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 6,
+    "points": 5065,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 6,
+    "points": 7899,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "FAN_ZHENDONG",
+    "player_name": "FAN Zhendong",
+    "country": "CHN",
+    "rank": 13,
+    "points": 3138,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 44,
+    "points": 1250,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 39,
+    "points": 1811,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 54,
+    "points": 329,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 41,
+    "points": 598,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 40,
+    "points": 598,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 44,
+    "points": 1409,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 58,
+    "points": 290,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 53,
+    "points": 369,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 44,
+    "points": 1923,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 36,
+    "points": 1361,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 44,
+    "points": 1052,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "XU_XIN",
+    "player_name": "XU Xin",
+    "country": "CHN",
+    "rank": 77,
+    "points": 368,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 98,
+    "points": 13,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 128,
+    "points": 362,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 122,
+    "points": 195,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 93,
+    "points": 228,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 166,
+    "points": 139,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 116,
+    "points": 226,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 153,
+    "points": 323,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 117,
+    "points": 396,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 108,
+    "points": 292,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 153,
+    "points": 101,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 130,
+    "points": 294,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "BOLL_TIMO",
+    "player_name": "BOLL Timo",
+    "country": "GER",
+    "rank": 142,
+    "points": 167,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 65,
+    "points": 402,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 83,
+    "points": 193,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 85,
+    "points": 369,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 84,
+    "points": 462,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 46,
+    "points": 869,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 77,
+    "points": 268,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 61,
+    "points": 283,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 80,
+    "points": 487,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 63,
+    "points": 291,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 61,
+    "points": 221,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 82,
+    "points": 432,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "OVTCHAROV_D",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 63,
+    "points": 133,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 53,
+    "points": 305,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 54,
+    "points": 174,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 47,
+    "points": 1086,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 55,
+    "points": 173,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 62,
+    "points": 149,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 44,
+    "points": 1060,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 41,
+    "points": 1775,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 73,
+    "points": 62,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 51,
+    "points": 189,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 71,
+    "points": 148,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 45,
+    "points": 1675,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "ZHANG_JIKE",
+    "player_name": "ZHANG Jike",
+    "country": "CHN",
+    "rank": 50,
+    "points": 645,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 131,
+    "points": 273,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 177,
+    "points": 464,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 95,
+    "points": 206,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 138,
+    "points": 326,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 96,
+    "points": 197,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 115,
+    "points": 370,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 101,
+    "points": 373,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 116,
+    "points": 181,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 123,
+    "points": 68,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 175,
+    "points": 387,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 164,
+    "points": 395,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "SAMSONOV_V",
+    "player_name": "SAMSONOV Vladimir",
+    "country": "BLR",
+    "rank": 119,
+    "points": 190,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 77,
+    "points": 213,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 108,
+    "points": 130,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 65,
+    "points": 386,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 86,
+    "points": 277,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 100,
+    "points": 496,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 107,
+    "points": 138,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 85,
+    "points": 131,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 92,
+    "points": 405,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 107,
+    "points": 178,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 111,
+    "points": 387,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 79,
+    "points": 488,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "WANG_HAO",
+    "player_name": "WANG Hao",
+    "country": "CHN",
+    "rank": 82,
+    "points": 83,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 155,
+    "points": 235,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 180,
+    "points": 384,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 143,
+    "points": 83,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 154,
+    "points": 258,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 183,
+    "points": 76,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 183,
+    "points": 451,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 156,
+    "points": 365,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 119,
+    "points": 252,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 94,
+    "points": 493,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 162,
+    "points": 481,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 108,
+    "points": 446,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "WANG_LIQIN",
+    "player_name": "WANG Liqin",
+    "country": "CHN",
+    "rank": 141,
+    "points": 71,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 160,
+    "points": 23,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 104,
+    "points": 45,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 131,
+    "points": 115,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 111,
+    "points": 347,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 147,
+    "points": 242,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 89,
+    "points": 275,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 82,
+    "points": 177,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 135,
+    "points": 90,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 95,
+    "points": 284,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 136,
+    "points": 390,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 91,
+    "points": 499,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "SCHLAGER_W",
+    "player_name": "SCHLAGER Werner",
+    "country": "AUT",
+    "rank": 107,
+    "points": 455,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 58,
+    "points": 417,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 49,
+    "points": 1679,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 33,
+    "points": 1272,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 55,
+    "points": 448,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 55,
+    "points": 124,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 43,
+    "points": 1095,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 32,
+    "points": 682,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 52,
+    "points": 489,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 39,
+    "points": 1673,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 51,
+    "points": 446,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 50,
+    "points": 1681,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "MIZUTANI_J",
+    "player_name": "MIZUTANI Jun",
+    "country": "JPN",
+    "rank": 29,
+    "points": 626,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 61,
+    "points": 46,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 84,
+    "points": 242,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 117,
+    "points": 61,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 106,
+    "points": 80,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 102,
+    "points": 318,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 65,
+    "points": 206,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 57,
+    "points": 433,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 56,
+    "points": 77,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 71,
+    "points": 147,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 69,
+    "points": 16,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 106,
+    "points": 500,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "CHUANG_CC",
+    "player_name": "CHUANG Chih-Yuan",
+    "country": "TPE",
+    "rank": 106,
+    "points": 287,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 16,
+    "points": 2100,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 11,
+    "points": 2101,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 12,
+    "points": 2407,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 13,
+    "points": 2784,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 7,
+    "points": 2065,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 15,
+    "points": 2387,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 10,
+    "points": 2098,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 7,
+    "points": 2280,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 8,
+    "points": 2136,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 12,
+    "points": 2311,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 11,
+    "points": 2456,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "116620",
+    "player_name": "DUDA Benedikt",
+    "country": "GER",
+    "rank": 12,
+    "points": 2442,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 10,
+    "points": 1977,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 9,
+    "points": 2040,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 9,
+    "points": 2306,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 7,
+    "points": 2632,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 13,
+    "points": 2300,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 7,
+    "points": 2638,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 8,
+    "points": 2598,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 16,
+    "points": 1995,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 14,
+    "points": 2777,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 16,
+    "points": 2811,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 9,
+    "points": 1950,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "114715",
+    "player_name": "QIU Dang",
+    "country": "GER",
+    "rank": 9,
+    "points": 2294,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 14,
+    "points": 2796,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 10,
+    "points": 2583,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 11,
+    "points": 2233,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 17,
+    "points": 1880,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 11,
+    "points": 2224,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 10,
+    "points": 2665,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 16,
+    "points": 2442,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 9,
+    "points": 2659,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 15,
+    "points": 2311,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 13,
+    "points": 2491,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 18,
+    "points": 2237,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "119588",
+    "player_name": "LIANG Jingkun",
+    "country": "CHN",
+    "rank": 14,
+    "points": 1991,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 15,
+    "points": 2353,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 14,
+    "points": 2607,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 11,
+    "points": 2329,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 19,
+    "points": 1709,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 14,
+    "points": 2027,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 17,
+    "points": 1713,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 17,
+    "points": 2436,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 11,
+    "points": 1634,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 18,
+    "points": 2425,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 15,
+    "points": 2098,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 18,
+    "points": 2499,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "132992",
+    "player_name": "LEBRUN Alexis",
+    "country": "FRA",
+    "rank": 9,
+    "points": 1907,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 11,
+    "points": 2045,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 15,
+    "points": 1753,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 14,
+    "points": 1745,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 11,
+    "points": 1866,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 19,
+    "points": 1952,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 15,
+    "points": 1671,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 11,
+    "points": 1763,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 17,
+    "points": 1844,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 17,
+    "points": 1842,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 17,
+    "points": 2245,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 12,
+    "points": 2542,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "115029",
+    "player_name": "LIND Anders",
+    "country": "DEN",
+    "rank": 11,
+    "points": 2575,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 21,
+    "points": 2102,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 18,
+    "points": 1666,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 12,
+    "points": 1739,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 12,
+    "points": 2494,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 17,
+    "points": 2341,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 17,
+    "points": 1759,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 17,
+    "points": 1891,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 12,
+    "points": 1879,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 16,
+    "points": 2173,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 18,
+    "points": 1772,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 18,
+    "points": 1672,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "118927",
+    "player_name": "JORGIC Darko",
+    "country": "SLO",
+    "rank": 15,
+    "points": 2020,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 18,
+    "points": 1823,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 19,
+    "points": 1878,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 14,
+    "points": 2318,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 18,
+    "points": 1693,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 21,
+    "points": 1728,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 12,
+    "points": 1904,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 21,
+    "points": 1533,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 13,
+    "points": 2070,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 22,
+    "points": 1922,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 21,
+    "points": 1478,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 17,
+    "points": 2010,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "102832",
+    "player_name": "FRANZISKA Patrick",
+    "country": "GER",
+    "rank": 17,
+    "points": 1344,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 21,
+    "points": 1731,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 21,
+    "points": 2292,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 18,
+    "points": 1411,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 15,
+    "points": 1764,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 19,
+    "points": 1677,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 15,
+    "points": 1861,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 22,
+    "points": 1461,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 21,
+    "points": 1741,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 19,
+    "points": 1586,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 23,
+    "points": 2000,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 23,
+    "points": 1742,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "112062",
+    "player_name": "GAUZY Simon",
+    "country": "FRA",
+    "rank": 23,
+    "points": 1585,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 18,
+    "points": 2133,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 20,
+    "points": 1964,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 17,
+    "points": 1279,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 20,
+    "points": 1308,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 14,
+    "points": 1301,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 16,
+    "points": 2084,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 19,
+    "points": 2135,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 22,
+    "points": 2114,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 23,
+    "points": 1600,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 19,
+    "points": 1449,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 23,
+    "points": 1715,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "121514",
+    "player_name": "AN Jaehyun",
+    "country": "KOR",
+    "rank": 17,
+    "points": 1844,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 17,
+    "points": 1614,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 25,
+    "points": 1796,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 20,
+    "points": 1341,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 18,
+    "points": 1818,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 18,
+    "points": 1454,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 18,
+    "points": 1698,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 18,
+    "points": 1893,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 21,
+    "points": 1938,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 19,
+    "points": 1825,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 15,
+    "points": 1431,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 16,
+    "points": 2107,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "133694",
+    "player_name": "TOGAMI Shunsuke",
+    "country": "JPN",
+    "rank": 17,
+    "points": 1792,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 25,
+    "points": 1649,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 16,
+    "points": 1252,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 24,
+    "points": 1849,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 20,
+    "points": 2038,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 17,
+    "points": 1287,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 25,
+    "points": 1120,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 24,
+    "points": 1113,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 24,
+    "points": 1614,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 18,
+    "points": 1311,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 21,
+    "points": 1207,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 19,
+    "points": 1120,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "135050",
+    "player_name": "CHEN Yuanyu",
+    "country": "CHN",
+    "rank": 21,
+    "points": 1231,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 22,
+    "points": 1442,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 27,
+    "points": 1899,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 18,
+    "points": 1520,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 19,
+    "points": 1970,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 17,
+    "points": 2041,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 25,
+    "points": 1319,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 26,
+    "points": 1479,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 21,
+    "points": 1678,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 27,
+    "points": 2033,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 25,
+    "points": 1420,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 23,
+    "points": 1090,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "119533",
+    "player_name": "ZHOU Qihao",
+    "country": "CHN",
+    "rank": 18,
+    "points": 1244,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 18,
+    "points": 1331,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 24,
+    "points": 1172,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 19,
+    "points": 1513,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 20,
+    "points": 1665,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 23,
+    "points": 1655,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 24,
+    "points": 1292,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 27,
+    "points": 1071,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 22,
+    "points": 1068,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 28,
+    "points": 1852,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 27,
+    "points": 1054,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 25,
+    "points": 1341,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "134718",
+    "player_name": "PORET Thibault",
+    "country": "FRA",
+    "rank": 20,
+    "points": 1911,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 27,
+    "points": 1040,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 19,
+    "points": 1300,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 19,
+    "points": 1148,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 19,
+    "points": 2004,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 23,
+    "points": 1111,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 23,
+    "points": 1372,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 28,
+    "points": 1845,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 25,
+    "points": 1311,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 21,
+    "points": 1982,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 21,
+    "points": 1632,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 26,
+    "points": 1157,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "135367",
+    "player_name": "OH Junsung",
+    "country": "KOR",
+    "rank": 21,
+    "points": 1361,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 25,
+    "points": 1773,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 24,
+    "points": 1720,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 27,
+    "points": 1666,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 22,
+    "points": 1863,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 28,
+    "points": 1103,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 22,
+    "points": 1219,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 25,
+    "points": 1389,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 27,
+    "points": 1883,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 29,
+    "points": 1520,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 23,
+    "points": 1793,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 26,
+    "points": 1187,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "144528",
+    "player_name": "COTON Flavien",
+    "country": "FRA",
+    "rank": 21,
+    "points": 1279,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 30,
+    "points": 1147,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 29,
+    "points": 1487,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 28,
+    "points": 1396,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 27,
+    "points": 976,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 31,
+    "points": 916,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 31,
+    "points": 1119,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 22,
+    "points": 1089,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 22,
+    "points": 919,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 21,
+    "points": 1454,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 25,
+    "points": 1109,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 22,
+    "points": 1409,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "107028",
+    "player_name": "OVTCHAROV Dimitrij",
+    "country": "GER",
+    "rank": 22,
+    "points": 1147,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 27,
+    "points": 1792,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 29,
+    "points": 1397,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 22,
+    "points": 1300,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 25,
+    "points": 1283,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 23,
+    "points": 846,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 22,
+    "points": 1380,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 32,
+    "points": 1097,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 25,
+    "points": 1337,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 30,
+    "points": 971,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 24,
+    "points": 1593,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 23,
+    "points": 902,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "203067",
+    "player_name": "WEN Ruibo",
+    "country": "CHN",
+    "rank": 26,
+    "points": 1623,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 31,
+    "points": 1665,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 30,
+    "points": 1726,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 31,
+    "points": 924,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 27,
+    "points": 1677,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 33,
+    "points": 1102,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 28,
+    "points": 1145,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 32,
+    "points": 1172,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 27,
+    "points": 1061,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 26,
+    "points": 787,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 32,
+    "points": 1277,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 28,
+    "points": 1599,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "116021",
+    "player_name": "JHA Kanak",
+    "country": "USA",
+    "rank": 32,
+    "points": 870,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 25,
+    "points": 1395,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 28,
+    "points": 811,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 27,
+    "points": 1107,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 33,
+    "points": 1605,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 25,
+    "points": 962,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 27,
+    "points": 697,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 31,
+    "points": 1620,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 29,
+    "points": 919,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 34,
+    "points": 1317,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 30,
+    "points": 1097,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 30,
+    "points": 1655,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "122777",
+    "player_name": "UDA Yukiya",
+    "country": "JPN",
+    "rank": 25,
+    "points": 1579,
+    "date": "2023-12",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 33,
+    "points": 619,
+    "date": "2023-01",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 31,
+    "points": 682,
+    "date": "2023-02",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 27,
+    "points": 1221,
+    "date": "2023-03",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 29,
+    "points": 1397,
+    "date": "2023-04",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 28,
+    "points": 1186,
+    "date": "2023-05",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 33,
+    "points": 974,
+    "date": "2023-06",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 27,
+    "points": 1227,
+    "date": "2023-07",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 33,
+    "points": 1513,
+    "date": "2023-08",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 34,
+    "points": 1490,
+    "date": "2023-09",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 29,
+    "points": 646,
+    "date": "2023-10",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 31,
+    "points": 720,
+    "date": "2023-11",
+    "week": null
+  },
+  {
+    "player_id": "116532",
+    "player_name": "PUCAR Tomislav",
+    "country": "CRO",
+    "rank": 31,
+    "points": 1278,
+    "date": "2023-12",
+    "week": null
+  }
+]
